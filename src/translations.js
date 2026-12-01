@@ -210,6 +210,24 @@ projects: {
       image: 'schoolpay.webp',
       url: 'https://schoolpay.wuaze.com',
     },
+
+
+    {
+  id: 'kliro',
+  name: 'KLIRO',
+  category: 'Product Management · Coordination UI/UX',
+  type: 'Concept produit · Prototype',
+  description: "Conception d'un projet de plateforme de réservation de prestations de lavage automobile sans eau. Définition de la vision et du périmètre fonctionnel, coordination de plus de 15 designers UI/UX et graphistes, structuration du parcours utilisateur et supervision de la conception des interfaces et du prototype haute fidélité, présenté et validé par un jury.",
+  technologies: 'Vision produit · UX/UI · Prototype haute fidélité',
+  imageAlt: 'Présentation du concept KLIRO',
+  linkLabel: 'Projet KLIRO',
+  image:'Kliro.webp' ,
+  url: null,
+  bannerLabel: 'Product design & coordination',
+  bannerDescription: 'Vision produit · UX/UI · Prototype',
+},
+
+
     {
       id: 'orbit',
       name: 'Orbit Pro',
@@ -619,6 +637,22 @@ projects: {
       image: 'schoolpay.webp',
       url: 'https://schoolpay.wuaze.com',
     },
+
+    {
+  id: 'kliro',
+  name: 'KLIRO',
+  category: 'Product Management · UI/UX Coordination',
+  type: 'Product Concept · Prototype',
+  description: 'Design of a digital platform concept for booking waterless car wash services. Defined the product vision and functional scope, coordinated more than 15 UI/UX designers and graphic designers, structured the user journey and oversaw the design of the interfaces and high-fidelity prototype, which was presented to and approved by a jury.',
+  technologies: 'Product Vision · UX/UI · High-Fidelity Prototype',
+  imageAlt: 'KLIRO concept presentation',
+  linkLabel: 'KLIRO Project',
+  image: 'Kliro.webp',
+  url: null,
+  bannerLabel: 'Product Design & Coordination',
+  bannerDescription: 'Product Vision · UX/UI · Prototype',
+},
+
     {
       id: 'orbit',
       name: 'Orbit Pro',
